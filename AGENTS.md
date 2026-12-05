@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Keep the existing TanStack Start framework; this environment does not support switching to Next.js.
+- Keep stage-one service and availability fixtures separate from presentation and hold booking intent only in React state; the requested experience is explicitly local and nonpersistent.
+- Use one catalog route with accessible dialogs for selection and booking; these steps do not need independent URLs.
+- Defer the staff panel and all connected services; the brief's final stage restrictions take precedence over its earlier capability list.
