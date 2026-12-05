@@ -5,11 +5,11 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { StudioBooking } from "@/components/studio-booking";
 import { categories, filterServices, type Category, type Service } from "@/lib/studio-demo";
-import hair from "@/assets/studio-hair.asset.json";
-import nails from "@/assets/studio-nails.asset.json";
-import beauty from "@/assets/studio-beauty.asset.json";
+import hair from "@/assets/studio-hair.webp";
+import nails from "@/assets/studio-nails.webp";
+import beauty from "@/assets/studio-beauty.webp";
 
-const images = { hair: hair.url, nails: nails.url, beauty: beauty.url };
+const images = { hair, nails, beauty };
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
     { title: "Serviços e agendamento | stúdio e design" },
@@ -39,7 +39,7 @@ function Index() {
     </div></header>
     <main>
       <section className="hero" aria-labelledby="hero-title">
-        <img src={hair.url} className="hero-image" alt="Cabelo longo com ondas e brilho em um ambiente de salão" fetchPriority="high" />
+        <img src={hair} className="hero-image" alt="Cabelo longo com ondas e brilho em um ambiente de salão" fetchPriority="high" />
         <div className="hero-content studio-container"><div className="hero-copy">
           <span className="eyebrow">SEU TEMPO. SUA BELEZA. SEU MOMENTO.</span>
           <h1 id="hero-title">stúdio e design<br /><em>Beleza que é sua.</em></h1>
